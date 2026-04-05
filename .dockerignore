@@ -1,0 +1,11 @@
+.git
+.github
+*.md
+Dockerfile
+docker-compose.yaml
+Makefile
+.env
+coverage.out
+coverage.html
+main.exe
+booking-service
